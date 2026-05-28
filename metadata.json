@@ -1,0 +1,6 @@
+{
+  "name": "Tagbilaran Cultural Concierge",
+  "description": "An interactive digital heritage portal and AI cultural concierge for Tagbilaran City, celebrating historical landmarks, clay craft traditions, and creative community districts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
